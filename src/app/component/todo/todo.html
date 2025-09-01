@@ -1,0 +1,11 @@
+<div class="todo-item">
+  <input 
+    type="checkbox" 
+    [checked]="myTodo.completed"
+    (click)="toggleCompleted()">
+  <span 
+    [class.completed]="myTodo.completed"
+    (click)="toggleCompleted()">
+    {{ myTodo.name }}
+  </span>
+</div>

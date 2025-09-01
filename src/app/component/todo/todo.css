@@ -1,0 +1,20 @@
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+}
+
+input[type="checkbox"] {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+span {
+  cursor: pointer;
+  user-select: none;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
